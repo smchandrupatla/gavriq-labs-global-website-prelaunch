@@ -18,6 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
   <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/products.css" />
 </head>
 <body>
   <div class="ambient ambient-one"></div>
@@ -52,6 +53,7 @@
   <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
   <nav class="nav-links" aria-label="Primary navigation">
   <a href="/what-we-do">What We Do</a>
+        <a href="/products">Products</a>
   <a href="/about">About</a>
   <a class="nav-cta" href="/contact">Contact</a>
   </nav>
@@ -80,6 +82,44 @@
       </div>
     </section>
 
+
+    <section id="products" class="product-section" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="product-intro">
+          <div><div class="eyebrow">OUR PRODUCT PORTFOLIO</div><h2 id="products-heading">Products in Development</h2></div>
+          <p>Purpose-built platforms for financial institutions and the teams that build, validate and operate their systems.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card-top">
+              <div class="product-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="8.5" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg></div>
+              <span class="product-status">In development</span>
+            </div>
+            <h3>Sand Bench Enterprise</h3>
+            <p class="product-category">Enterprise assurance &amp; test orchestration</p>
+            <p class="product-summary">An API-first platform designed to help teams model rules, generate synthetic test data, orchestrate validation and gather evidence before software changes reach production.</p>
+            <div class="product-mini-flow" aria-label="Define, validate, prove">
+              <span>Define</span><span class="mini-arrow" aria-hidden="true">→</span><span>Validate</span><span class="mini-arrow" aria-hidden="true">→</span><span>Prove</span>
+            </div>
+            <a class="product-card-link" href="/products#sand-bench">Explore architecture &amp; workflow <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="product-card sfs">
+            <div class="product-card-top">
+              <div class="product-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 4.4-3.3 7.8-8 10-4.7-2.2-8-5.6-8-10V6l8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.6"/></svg></div>
+              <span class="product-status">In development</span>
+            </div>
+            <h3>GAVRIQ SFS</h3>
+            <p class="product-category">Sanctions &amp; fraud screening</p>
+            <p class="product-summary">A payment screening platform designed to evaluate incoming transactions against sanctions and fraud controls, support risk-based decisions and give investigators an auditable review workflow.</p>
+            <div class="product-mini-flow" aria-label="Ingest, screen, decide">
+              <span>Ingest</span><span class="mini-arrow" aria-hidden="true">→</span><span>Screen</span><span class="mini-arrow" aria-hidden="true">→</span><span>Decide</span>
+            </div>
+            <a class="product-card-link" href="/products#gavriq-sfs">Explore architecture &amp; workflow <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <p class="product-status-note">Both products are under active development. Capabilities and architecture are subject to validation and change.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

@@ -23,6 +23,7 @@ Mostly a static HTML/CSS/JS site, plus one small Worker script for the contact f
 ```
 /               index.html         Home
 /what-we-do     what-we-do.html    What We Do
+/products       products.html      Products in Development
 /about          about.html         About
 /contact        contact.html       Contact (enquiry form)
 /privacy        privacy.html       Privacy Policy
@@ -34,9 +35,9 @@ Mostly a static HTML/CSS/JS site, plus one small Worker script for the contact f
 .well-known/security.txt           RFC 9116 security contact
 ```
 
-The header/footer markup (nav, brand, legal links, copyright) is duplicated across every page rather than templated — there's no build step to generate it from a shared source. When changing the header or footer, update it in all ten HTML files.
+The header/footer markup (nav, brand, legal links, copyright) is duplicated across every page rather than templated — there's no build step to generate it from a shared source. When changing the header or footer, update it in all eleven HTML files.
 
-Shared assets: `styles.css`, `script.js`, `assets/logo.svg`.
+Shared assets: `styles.css`, `script.js`, `assets/logo.svg`. The home product cards and products page also use `products.css`. Product descriptions and diagrams are conceptual prelaunch material, not claims of current production readiness.
 
 Deployment configuration (Cloudflare Workers static assets + one Worker script):
 - `wrangler.jsonc` — asset serving config (`html_handling: auto-trailing-slash` for clean URLs, `not_found_handling: 404-page`, `run_worker_first: ["/api/*"]` so the API route below reaches the Worker instead of being swallowed by the 404 fallback)
