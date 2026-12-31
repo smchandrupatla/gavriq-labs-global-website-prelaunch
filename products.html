@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore Sand Bench Enterprise and GAVRIQ SFS, two platforms in development for enterprise assurance and payment screening by GAVRIQ Labs Global." />
+  <title>Products in Development | GAVRIQ Labs Global</title>
+  <link rel="canonical" href="https://gavriqlabsglobal.com/products" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GAVRIQ Labs Global" />
+  <meta property="og:title" content="Products in Development | GAVRIQ Labs Global" />
+  <meta property="og:description" content="Enterprise assurance and payment screening platforms under development." />
+  <meta property="og:url" content="https://gavriqlabsglobal.com/products" />
+  <meta property="og:image" content="https://gavriqlabsglobal.com/assets/logo.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/products.css" />
+</head>
+<body class="products-body">
+  <a href="#main-content" class="products-skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="/" aria-label="GAVRIQ Labs Global home">
+        <span class="brand-copy"><strong>GAVRIQ</strong><small>LABS GLOBAL</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/what-we-do">What We Do</a>
+        <a href="/products" aria-current="page">Products</a>
+        <a href="/about">About</a>
+        <a class="nav-cta" href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main-content" class="products-page">
+    <section class="products-hero">
+      <div class="container">
+        <div class="eyebrow">GAVRIQ LABS GLOBAL · PRODUCT PORTFOLIO</div>
+        <h1>Products in Development</h1>
+        <p>Two complementary platforms designed for financial technology: prove that controls work before release, and apply those controls to payment screening.</p>
+        <nav aria-label="Product navigation" class="product-jumps">
+          <a href="#sand-bench"><span class="jump-dot" aria-hidden="true"></span>Sand Bench Enterprise</a>
+          <a href="#gavriq-sfs"><span class="jump-dot" aria-hidden="true"></span>GAVRIQ SFS</a>
+        </nav>
+      </div>
+    </section>
+    <div class="container">
+      <section id="sand-bench" class="product-detail" aria-labelledby="sand-bench-title">
+        <header class="product-detail-header">
+          <div>
+            <div class="product-overline"><span class="product-status">In development</span></div>
+            <h2 id="sand-bench-title">Sand Bench Enterprise</h2>
+            <p class="product-subtitle">Enterprise assurance &amp; test orchestration</p>
+          </div>
+          <p class="product-description">An API-first platform designed to bring rule assurance, synthetic data, test orchestration and governance together, so teams can validate outcomes and build traceable release evidence.</p>
+        </header>
+        <figure class="product-diagram" aria-labelledby="sand-arch-title">
+          <div class="diagram-heading"><h3 id="sand-arch-title">Conceptual architecture</h3><span>Assurance platform</span></div>
+          <div class="diagram-band"><strong>Access &amp; governance</strong><span>Portal and APIs · controlled access · environment boundaries · configuration governance</span></div>
+          <div class="arch-flow">
+            <div class="arch-node"><div class="node-type">Design</div><h4>Catalogue &amp; rules</h4><ul><li>Message schemas</li><li>Rule modelling</li><li>Test scenarios</li></ul></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node core"><div class="node-type">Sand Bench</div><h4>Assurance engine</h4><ul><li>Synthetic data generation</li><li>Validation &amp; rule assurance</li><li>Test execution orchestration</li></ul></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><div class="node-type">Execute</div><h4>Target systems</h4><ul><li>Controlled test environments</li><li>API &amp; messaging integration</li><li>Outcome capture</li></ul></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><div class="node-type">Evaluate</div><h4>Evidence &amp; reports</h4><ul><li>Expected vs actual</li><li>Traceable results</li><li>Release review</li></ul></div>
+          </div>
+          <div class="diagram-band diagram-bottom"><strong>Control layer</strong><span>Versioned configurations · governed execution · audit trail · reporting</span></div>
+          <figcaption>Logical component view; actual deployment topology and feature availability may evolve as development progresses.</figcaption>
+        </figure>
+        <div class="product-workflow">
+          <h3 class="workflow-heading">Typical assurance workflow</h3>
+          <ol class="workflow-list">
+            <li><strong>Define controls</strong><p>Model messages, rules and expected outcomes.</p></li>
+            <li><strong>Prepare test data</strong><p>Build synthetic datasets and scenario coverage.</p></li>
+            <li><strong>Run &amp; compare</strong><p>Execute against a test environment and evaluate results.</p></li>
+            <li><strong>Review evidence</strong><p>Investigate differences and support release decisions.</p></li>
+          </ol>
+        </div>
+      </section>
+      <section id="gavriq-sfs" class="product-detail sfs" aria-labelledby="sfs-title">
+        <header class="product-detail-header">
+          <div>
+            <div class="product-overline"><span class="product-status">In development</span></div>
+            <h2 id="sfs-title">GAVRIQ SFS</h2>
+            <p class="product-subtitle">Sanctions &amp; fraud screening</p>
+          </div>
+          <p class="product-description">A payment screening platform designed to receive transactions across channels, assess sanctions and fraud risk, support controlled decisioning, and route exceptions for human review with an auditable record.</p>
+        </header>
+        <figure class="product-diagram" aria-labelledby="sfs-arch-title">
+          <div class="diagram-heading"><h3 id="sfs-arch-title">Conceptual architecture</h3><span>Payment screening platform</span></div>
+          <div class="diagram-band"><strong>Access &amp; policy controls</strong><span>Organisation identity · role-based access · approved screening lists &amp; rules · separation of duties</span></div>
+          <div class="arch-flow">
+            <div class="arch-node"><div class="node-type">Ingest</div><h4>Payment channels</h4><ul><li>REST API</li><li>Kafka / MQ</li><li>File integration</li></ul></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node core"><div class="node-type">Screen</div><h4>Screening engine</h4><ul><li>Intake &amp; validation</li><li>Sanctions list matching</li><li>Fraud rules &amp; controls</li></ul></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><div class="node-type">Decide</div><h4>Risk decisioning</h4><ul><li>Evaluate findings</li><li>Clear or flag for review</li><li>Controlled exceptions</li></ul></div><span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><div class="node-type">Act</div><h4>Operations &amp; audit</h4><ul><li>Investigator console</li><li>Case review</li><li>Decision evidence</li></ul></div>
+          </div>
+          <div class="diagram-band diagram-bottom"><strong>Control layer</strong><span>Access &amp; data isolation · list governance · decision traceability · audit evidence</span></div>
+          <figcaption>Illustrative logical view of the intended screening and investigation journey; integration and operational features remain subject to testing.</figcaption>
+        </figure>
+        <div class="product-workflow">
+          <h3 class="workflow-heading">Typical payment screening workflow</h3>
+          <ol class="workflow-list">
+            <li><strong>Receive payment</strong><p>Accept and validate the transaction from an integration channel.</p></li>
+            <li><strong>Evaluate risk</strong><p>Screen against maintained lists and relevant fraud controls.</p></li>
+            <li><strong>Route the decision</strong><p>Return a controlled outcome or send flagged items for review.</p></li>
+            <li><strong>Review &amp; record</strong><p>Investigate exceptions and retain traceable decision evidence.</p></li>
+          </ol>
+        </div>
+      </section>
+      <section class="product-linkage" aria-label="Complementary product integration">
+        <div><h2>Built to work together</h2><p>Sand Bench is designed to exercise screening scenarios against controlled SFS test environments, compare expected and actual outcomes, and produce assurance evidence.</p></div>
+        <a href="/contact" class="btn btn-primary">Discuss your use case</a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><div class="brand footer-brand"><span class="brand-copy"><strong>GAVRIQ</strong><small>LABS GLOBAL</small></span></div><p>GAVRIQ Labs Global — Intelligent technology. Built with purpose.</p></div>
+    </div>
+    <div class="container footer-legal-row">
+      <nav aria-label="Legal">
+        <a href="/privacy">Privacy</a><span aria-hidden="true">·</span>
+        <a href="/cookies">Cookies</a><span aria-hidden="true">·</span>
+        <a href="/terms">Terms</a><span aria-hidden="true">·</span>
+        <a href="/security">Security</a><span aria-hidden="true">·</span>
+        <a href="/accessibility">Accessibility</a><span aria-hidden="true">·</span>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> GAVRIQ Labs Global. All rights reserved.</span>
+      <span>Australia · Corporate registration details in progress.</span>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
